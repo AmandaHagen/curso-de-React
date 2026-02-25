@@ -3,8 +3,10 @@ import { useEffect, useState } from "react";
 import Tasks from "./components/Tasks";
 import AddTasks from "./components/AddTask";
 import Title from "./components/Title";
+import { v4 as uuidv4 } from "uuid";
 
 function App() {
+  const id = uuidv4();
   const [tasks, setTasks] = useState(
     JSON.parse(localStorage.getItem("tasks")) || [],
   );
@@ -52,7 +54,7 @@ function App() {
   /*Adicionar nova tarefa*/
   function onAddTaskSubmit(title, description) {
     const newTask = {
-      id: v4(), // Gerar um ID único para a nova tarefa
+      id: uuidv4(), // Gerar um ID único para a nova tarefa
       title,
       description,
       isCompleted: false,

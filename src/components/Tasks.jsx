@@ -20,6 +20,7 @@ function Tasks({ tasks, onTaskClick, onDeleteTaskClick }) {
             onClick={() => onTaskClick(task.id)}
             className={`bg-slate-400 text-left w-full text-white p-2 rounded-md ${task.isCompleted && "line-through"}`}
           >
+            {task.isCompleted && "✓ "}
             {task.title}
           </button>
 

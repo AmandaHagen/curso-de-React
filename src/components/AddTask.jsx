@@ -4,9 +4,10 @@ import Input from "./Input";
 function AddTask({ onAddTaskSubmit }) {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
+
   return (
     <div
-      className="bg-slate-400 text-left  text-white p-2 rounded-md flex flex-col gap-4"
+      className="bg-slate-400 text-left  text-slate-400 p-2 rounded-md flex flex-col justif gap-4"
       // className="w-screen h-screen bg-slate-500 flex justify-center p-6"
     >
       <Input
