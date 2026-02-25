@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Estudar React",
+    "description": "Ler a documentação do React e criar um projeto teste",
+    "isCompleted": false
+  },
+  {
+    "id": 2,
+    "title": "Fazer exercícios",
+    "description": "Resolver exercícios práticos sobre React",
+    "isCompleted": false
+  },
+  {
+    "id": 3,
+    "title": "Criar um projeto",
+    "description": "Desenvolver um projeto simples utilizando React",
+    "isCompleted": false
+  }
+]
